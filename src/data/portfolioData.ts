@@ -166,9 +166,15 @@ export const PORTFOLIO_PROJECTS: Project[] = [
 ];
 
 /* ───────────── 8. SERVICES & PRICING ───────────── */
-export const SERVICES_PRICING = [
+export interface ServicePricing {
+  id: string;
+  title: string;
+  priceLabel: string;
+  price: string;
+  featured?: boolean;
+}
 
-] as const;
+export const SERVICES_PRICING: readonly ServicePricing[] = [];
 
 /* ───────────── 9. HEADLINE NUMBERS (under hero) ───────────── */
 export const CLIENT_STATS = [

@@ -58,7 +58,7 @@ export const Services: React.FC = () => {
       {/* Service cards: glass rows, service on the left, price chip + action on the right */}
       <ul ref={listRef} className="grid-blur relative list-none p-0 m-0 w-full max-w-4xl grid grid-cols-2 gap-3 md:flex md:flex-col md:gap-4 z-10">
         {SERVICES_PRICING.map((service, i) => {
-          const featured = 'featured' in service && service.featured;
+          const featured = Boolean(service.featured);
           return (
             <li key={service.id} className="service-item">
               <a
