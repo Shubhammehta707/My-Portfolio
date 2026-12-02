@@ -3,6 +3,7 @@
 Red-and-black 3D portfolio (React + Three.js + GSAP). **You only do 3 things.**
 
 ---
+Live link: https://shubhamportfolio22.netlify.app/
 
 ## Step 1 · Generate your hero image in ChatGPT
 
